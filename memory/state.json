@@ -5,7 +5,7 @@
     "reason": null,
     "tripped_on": null
   },
-  "last_health": "2026-11-27T21:43:39+00:00",
+  "last_health": "2026-11-30T21:43:27+00:00",
   "equity_history": [
     {
       "date": "2026-09-23",
@@ -198,6 +198,10 @@
     {
       "date": "2026-11-27",
       "equity": 94736.29
+    },
+    {
+      "date": "2026-11-30",
+      "equity": 95209.66
     }
   ]
 }

@@ -60,3 +60,30 @@ Macro: September saw a Treasury yield surge (10Y highest since 2007, 30Y 5.6%), 
 
 **Context:** Versus the 2026-09 signal, this is the first month on the new Core & Shield rules, so everything is new: QQQM 50% (trend ON), VV, DBC and BTC, and SGOV 25%. SPY, BIL, IBIT and AGG are exits; the sell-only symbols are sold at the 2 Nov rebalance. DBC (momentum +26.5%, correlation -0.31) and BTC (momentum +24.8%) drove their selections; VV rode momentum +1.7%. SCHP and AGG were selected but their momentum is below the 1.21% SGOV hurdle, so their slots went to SGOV, and BTC's 10% was capped to 5%.
 Macro: October saw 10Y Treasury yields around 5.15-5.27%, oil volatile near $88-100, equities up while REITs lagged on yields.
+
+## Signal 2026-11 (as of 2026-11-30) -> allocation for 2026-12
+
+| # | ETF | Mom % | Vol % | Avg corr | Trend | rM | rV | rC | Score | Weight |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | **AGG** | 0.20 | 5.08 | 0.232 | -2 | 2 | 2 | 3 | 2.333 | 0% |
+| 2 | **SCHP** | -0.82 | 4.60 | 0.123 | -2 | 4 | 1 | 2 | 2.334 | 0% |
+| 3 | **DBC** | -0.27 | 19.74 | -0.242 | -2 | 3 | 5 | 1 | 3.000 | 0% |
+| 4 | **IGOV** | -3.19 | 8.15 | 0.306 | -2 | 6 | 3 | 5 | 4.670 | 0% |
+| 5 | **RWR** | -3.63 | 16.45 | 0.342 | -2 | 8 | 4 | 6 | 6.004 | 0% |
+| 6 | VAW | 1.58 | 24.25 | 0.474 | -2 | 1 | 9 | 9 | 6.332 | 0% |
+| 7 | VV | -1.49 | 24.93 | 0.433 | -2 | 5 | 10 | 8 | 7.668 | 0% |
+| 8 | IJH | -3.40 | 22.73 | 0.481 | -2 | 7 | 8 | 10 | 8.337 | 0% |
+| 9 | EFA | -4.88 | 20.72 | 0.499 | -2 | 9 | 6 | 12 | 9.005 | 0% |
+| 10 | IJR | -4.90 | 22.45 | 0.488 | -2 | 10 | 7 | 11 | 9.338 | 0% |
+| 11 | BTC | -7.41 | 45.66 | 0.287 | -2 | 12 | 12 | 4 | 9.340 | 0% |
+| 12 | EEM | -6.76 | 37.96 | 0.387 | -2 | 11 | 11 | 7 | 9.673 | 0% |
+
+**Momentum hurdle:** 1.25% (SGOV 4-month momentum); selected ETFs at or below it gave their slot to SGOV.
+
+**Shield (RAAM, 50% of portfolio):** SGOV 100%
+**Core:** SGOV 50%  ·  trend filter QQQM month-end 270.85 vs 10-month average 280.42 → **OFF: Core moved to SGOV**
+
+**Core & Shield target allocation:** SGOV 100%
+
+**Context:** Versus 2026-10, the whole portfolio moves to SGOV. QQQM exits because the Core trend filter turned OFF (month-end 270.85 is below its 10-month average of 280.42). VV, DBC and BTC leave the Shield. On momentum, VV (-1.5%), DBC (-0.3%) and BTC (-7.4%) all fell below the 1.25% SGOV hurdle, and VV and BTC also dropped out of the top 5 on volatility. AGG, SCHP, DBC, IGOV and RWR were selected but all are below the hurdle, so every Shield slot went to SGOV. VAW is the only ETF above the hurdle (+1.6%) but ranked 6th. The backtest's normal ranges list 100% cash as a designed outcome (trend off + Shield all cash).
+Macro: in November the 10Y was back near 5.15% and firmer rate-hike expectations weighed on stocks (S&P about -3.3% month-to-date by Nov 13). The Aggregate bond index ended a 5-week winning streak, and oil and precious metals fell.

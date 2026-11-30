@@ -3,6 +3,29 @@
 Findings from Claude web research (WebSearch/WebFetch), newest first. Context only: research never changes RAAM signals or weights.
 Format per entry: `## YYYY-MM-DD — topic`, question asked, 3–6 bullet summary, flags (if any), sources.
 
+## 2026-11-30 — month-end scan (effective month 2026-12)
+
+Searched: iShares closures/changes (IJH, IJR, EFA, EEM, AGG, IGOV, SGOV), Vanguard/Invesco/Schwab/SPDR (VV, VAW, QQQM, DBC, SCHP, RWR, SPY), Grayscale BTC, November macro. Research limited: search returned little ticker-specific news and no full-month November recap yet.
+
+- iShares: only non-universe wind-downs (IBMO iBonds Dec 2026 Term Muni, last trading day 12/1; Canadian CVD terminating Jan 2027). Nothing found on IJH, IJR, EFA, EEM, AGG, IGOV; SGOV trading normally (~$100.64 on Nov 20, 30-day SEC yield 3.89%, ex-div Nov 2).
+- Vanguard/Invesco/Schwab/SPDR: no closure, merger, ticker or index change found for universe tickers.
+- Grayscale BTC: trading normally (~$33.50 on Nov 6; one-month change about -7.5%); Q3 10-Q filed; no halt, custodian issue, creation/redemption suspension or regulatory action found.
+- Macro: early November saw a haven bid for Treasuries and oil falling on US–Iran de-escalation hopes; the week of Nov 9 saw the 10Y back near 5.15%, oil and precious metals lower, S&P 500 up ~2.3–2.5% for the week (close 7,561.67 Nov 13) but about -3.3% month-to-date; the Bloomberg US Aggregate fell that week, ending a five-week winning streak; firmer rate-hike expectations weighed on risk appetite.
+
+**Flags:** none
+
+Sources:
+- https://www.barchart.com/story/news/3859203/ishares-ibonds-etf-near-final-distribution-date
+- https://investingnews.com/blackrock-r-canada-announces-the-termination-of-ishares-convertible-bond-index-etf/
+- https://www.ishares.com/us/products/314116/ishares-0-3
+- https://www.benzinga.com/quote/SGOV
+- https://stockanalysis.com/etf/btc/history/
+- https://www.foxbusiness.com/quote?stockTicker=BTC
+- https://www.sec.gov/Archives/edgar/data/0002015034/000201503426000010/btc-20260930.htm
+- https://www.lpl.com/research/blog/weekly-market-performance-november-6-2026.html
+- https://www.lpl.com/research/blog/weekly-market-performance-november-13-2026.html
+- https://tapeboard.com/blog/weekly-recap-2026-11-13
+
 ## 2026-10-30 — month-end scan (effective month 2026-11)
 
 Searched: iShares closures/changes (IJH, IJR, EFA, EEM, AGG, IGOV), Vanguard/Invesco/Schwab/SPDR (VV, VAW, QQQM, DBC, SCHP, RWR, SPY), Grayscale BTC, October macro. Research limited: search returned little ticker-specific news.

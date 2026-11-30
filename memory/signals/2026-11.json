@@ -1,0 +1,250 @@
+{
+  "as_of": "2026-11-30",
+  "month": "2026-11",
+  "effective_month": "2026-12",
+  "generated_at": "2026-11-30T21:43:59+00:00",
+  "params": {
+    "lookbacks": {
+      "momentum_days": 84,
+      "correlation_days": 84,
+      "ewma_lambda": 0.94,
+      "vol_smooth_days": 10,
+      "atr_days": 42,
+      "upper_band_close_days": 63,
+      "lower_band_low_days": 105,
+      "history_calendar_days": 800
+    },
+    "ranking": {
+      "top_n": 5,
+      "w_momentum": 0.3333,
+      "w_volatility": 0.3333,
+      "w_correlation": 0.3334,
+      "tiebreak_x": 1000,
+      "momentum_hurdle": "cash",
+      "w_trend": 0
+    },
+    "ambiguities": {
+      "rank_convention": "1_is_best",
+      "tiebreak_sign": -1,
+      "vol_estimator": "close",
+      "lower_band": "hhv_low_minus_atr",
+      "trend_signal_lag_days": 1
+    }
+  },
+  "portfolio": {
+    "name": "Core & Shield",
+    "core": {
+      "SGOV": 0.5
+    },
+    "shield_weight": 0.5
+  },
+  "core_trend": {
+    "symbol": "QQQM",
+    "month_end_close": 270.85,
+    "sma": 280.419,
+    "sma_months": 10,
+    "on": false,
+    "off_to": "SGOV"
+  },
+  "shield_targets": {
+    "VV": 0.0,
+    "IJH": 0.0,
+    "IJR": 0.0,
+    "EFA": 0.0,
+    "EEM": 0.0,
+    "RWR": 0.0,
+    "DBC": 0.0,
+    "VAW": 0.0,
+    "AGG": 0.0,
+    "SCHP": 0.0,
+    "IGOV": 0.0,
+    "BTC": 0.0,
+    "SGOV": 1.0
+  },
+  "momentum_hurdle": {
+    "mode": "cash",
+    "value_pct": 1.247,
+    "cash_asset": "SGOV"
+  },
+  "table": [
+    {
+      "symbol": "AGG",
+      "momentum_pct": 0.198,
+      "vol_pct": 5.079,
+      "avg_corr": 0.2324,
+      "trend": -2,
+      "rank_M": 2.0,
+      "rank_V": 2.0,
+      "rank_C": 3.0,
+      "score": 2.3332,
+      "selected": true,
+      "weight": 0.0
+    },
+    {
+      "symbol": "SCHP",
+      "momentum_pct": -0.818,
+      "vol_pct": 4.596,
+      "avg_corr": 0.1228,
+      "trend": -2,
+      "rank_M": 4.0,
+      "rank_V": 1.0,
+      "rank_C": 2.0,
+      "score": 2.3341,
+      "selected": true,
+      "weight": 0.0
+    },
+    {
+      "symbol": "DBC",
+      "momentum_pct": -0.272,
+      "vol_pct": 19.737,
+      "avg_corr": -0.2422,
+      "trend": -2,
+      "rank_M": 3.0,
+      "rank_V": 5.0,
+      "rank_C": 1.0,
+      "score": 3.0001,
+      "selected": true,
+      "weight": 0.0
+    },
+    {
+      "symbol": "IGOV",
+      "momentum_pct": -3.194,
+      "vol_pct": 8.151,
+      "avg_corr": 0.3064,
+      "trend": -2,
+      "rank_M": 6.0,
+      "rank_V": 3.0,
+      "rank_C": 5.0,
+      "score": 4.6699,
+      "selected": true,
+      "weight": 0.0
+    },
+    {
+      "symbol": "RWR",
+      "momentum_pct": -3.63,
+      "vol_pct": 16.455,
+      "avg_corr": 0.342,
+      "trend": -2,
+      "rank_M": 8.0,
+      "rank_V": 4.0,
+      "rank_C": 6.0,
+      "score": 6.0036,
+      "selected": true,
+      "weight": 0.0
+    },
+    {
+      "symbol": "VAW",
+      "momentum_pct": 1.576,
+      "vol_pct": 24.245,
+      "avg_corr": 0.4738,
+      "trend": -2,
+      "rank_M": 1.0,
+      "rank_V": 9.0,
+      "rank_C": 9.0,
+      "score": 6.332,
+      "selected": false,
+      "weight": 0.0
+    },
+    {
+      "symbol": "VV",
+      "momentum_pct": -1.494,
+      "vol_pct": 24.933,
+      "avg_corr": 0.4326,
+      "trend": -2,
+      "rank_M": 5.0,
+      "rank_V": 10.0,
+      "rank_C": 8.0,
+      "score": 7.6682,
+      "selected": false,
+      "weight": 0.0
+    },
+    {
+      "symbol": "IJH",
+      "momentum_pct": -3.398,
+      "vol_pct": 22.729,
+      "avg_corr": 0.4811,
+      "trend": -2,
+      "rank_M": 7.0,
+      "rank_V": 8.0,
+      "rank_C": 10.0,
+      "score": 8.3369,
+      "selected": false,
+      "weight": 0.0
+    },
+    {
+      "symbol": "EFA",
+      "momentum_pct": -4.878,
+      "vol_pct": 20.718,
+      "avg_corr": 0.4988,
+      "trend": -2,
+      "rank_M": 9.0,
+      "rank_V": 6.0,
+      "rank_C": 12.0,
+      "score": 9.0052,
+      "selected": false,
+      "weight": 0.0
+    },
+    {
+      "symbol": "IJR",
+      "momentum_pct": -4.899,
+      "vol_pct": 22.448,
+      "avg_corr": 0.4879,
+      "trend": -2,
+      "rank_M": 10.0,
+      "rank_V": 7.0,
+      "rank_C": 11.0,
+      "score": 9.3384,
+      "selected": false,
+      "weight": 0.0
+    },
+    {
+      "symbol": "BTC",
+      "momentum_pct": -7.407,
+      "vol_pct": 45.659,
+      "avg_corr": 0.2872,
+      "trend": -2,
+      "rank_M": 12.0,
+      "rank_V": 12.0,
+      "rank_C": 4.0,
+      "score": 9.3402,
+      "selected": false,
+      "weight": 0.0
+    },
+    {
+      "symbol": "EEM",
+      "momentum_pct": -6.756,
+      "vol_pct": 37.956,
+      "avg_corr": 0.3873,
+      "trend": -2,
+      "rank_M": 11.0,
+      "rank_V": 11.0,
+      "rank_C": 7.0,
+      "score": 9.6732,
+      "selected": false,
+      "weight": 0.0
+    }
+  ],
+  "targets": {
+    "VV": 0.0,
+    "IJH": 0.0,
+    "IJR": 0.0,
+    "EFA": 0.0,
+    "EEM": 0.0,
+    "RWR": 0.0,
+    "DBC": 0.0,
+    "VAW": 0.0,
+    "AGG": 0.0,
+    "SCHP": 0.0,
+    "IGOV": 0.0,
+    "BTC": 0.0,
+    "SGOV": 1.0,
+    "QQQM": 0.0,
+    "SPY": 0.0,
+    "BIL": 0.0,
+    "TIP": 0.0,
+    "IBIT": 0.0
+  },
+  "caps_applied": {},
+  "executed": null,
+  "data_feed": "sip"
+}

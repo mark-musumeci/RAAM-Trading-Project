@@ -7,12 +7,24 @@ Variant returns run from the open of the month's first trading day to the open o
 | Month | Live account | Live model | Previous live (60/40 Core) | No Bitcoin | Core 50% SPY | Core 40% SPY / 10% AGG | Bitcoin satellite | + Gold (13 candidates) | 60/40 |
 |---|---|---|---|---|---|---|---|---|---|
 | 2026-10 | +0.27% | +0.20% | n/a | +0.45% | −0.48% | −0.14% | +0.08% | n/a | +0.66% |
-| 2026-11 (to 2026-11-02) | −1.11% | −1.37% | −0.61% | −1.29% | −0.79% | −0.69% | −1.34% | −1.33% | −0.59% |
-| **Since start** | **−0.84%** | **−1.17%** | **−0.61%** | **−0.85%** | **−1.26%** | **−0.83%** | **−1.26%** | **−1.33%** | **+0.06%** |
+| 2026-11 (to 2026-11-30) | −5.04% | −5.35% | −3.66% | −4.08% | −4.35% | −4.00% | −5.20% | −5.31% | −2.09% |
+| **Since start** | **−4.79%** | **−5.16%** | **−3.66%** | **−3.65%** | **−4.81%** | **−4.13%** | **−5.12%** | **−5.31%** | **−1.45%** |
 
 *Since start* compounds each column from its first tracked month; n/a = not yet tracked.
 
 ## What each variant held
+
+### 2026-12 (signal 2026-11-30, recorded 2026-11-30)
+
+| Variant | Holdings |
+|---|---|
+| Live model | SGOV 100% |
+| Previous live (60/40 Core) | SGOV 50%, SPY 30%, AGG 20% |
+| No Bitcoin | SGOV 100% |
+| Core 50% SPY | SGOV 50%, SPY 50% |
+| Core 40% SPY / 10% AGG | SGOV 50%, SPY 40%, AGG 10% |
+| Bitcoin satellite | SGOV 100% |
+| + Gold (13 candidates) | SGOV 100% |
 
 ### 2026-11 (signal 2026-10-30, recorded 2026-10-30)
 
