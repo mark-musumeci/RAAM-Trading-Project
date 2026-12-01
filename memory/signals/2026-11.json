@@ -245,6 +245,71 @@
     "IBIT": 0.0
   },
   "caps_applied": {},
-  "executed": null,
+  "executed": {
+    "at": "2026-12-01T14:46:40+00:00",
+    "date": "2026-12-01",
+    "fills": [
+      {
+        "id": "555bed6b-627e-47ca-9e8f-f14be729fc29",
+        "symbol": "DBC",
+        "side": "sell",
+        "status": "filled",
+        "filled_qty": "305.047448152",
+        "filled_avg_price": "29.91",
+        "notional": null,
+        "qty": "305.047448152",
+        "ref_price": 29.915,
+        "slippage_bps": 1.7
+      },
+      {
+        "id": "5370e1f3-f965-4752-b701-4af9f048763b",
+        "symbol": "VV",
+        "side": "sell",
+        "status": "filled",
+        "filled_qty": "28.453976151",
+        "filled_avg_price": "339.35",
+        "notional": null,
+        "qty": "28.453976151",
+        "ref_price": 339.58,
+        "slippage_bps": 6.8
+      },
+      {
+        "id": "63103841-c22b-4bd1-aa53-39ab9998b1e9",
+        "symbol": "BTC",
+        "side": "sell",
+        "status": "filled",
+        "filled_qty": "145.903519061",
+        "filled_avg_price": "26.86",
+        "notional": null,
+        "qty": "145.903519061",
+        "ref_price": 26.8,
+        "slippage_bps": -22.4
+      },
+      {
+        "id": "b08b52cd-7cd6-4c84-917d-2f0cf5841574",
+        "symbol": "QQQM",
+        "side": "sell",
+        "status": "filled",
+        "filled_qty": "174.407508675",
+        "filled_avg_price": "272.7",
+        "notional": null,
+        "qty": "174.407508675",
+        "ref_price": 273.0,
+        "slippage_bps": 11.0
+      },
+      {
+        "id": "ff27728c-fbbb-4774-a264-3c587b126d9f",
+        "symbol": "SGOV",
+        "side": "buy",
+        "status": "filled",
+        "filled_qty": "702.208125871",
+        "filled_avg_price": "100.42",
+        "notional": "70515.75",
+        "qty": null,
+        "ref_price": 100.415,
+        "slippage_bps": 0.5
+      }
+    ]
+  },
   "data_feed": "sip"
 }

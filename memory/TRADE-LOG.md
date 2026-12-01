@@ -21,3 +21,8 @@ Append-only. Rows are written by `scripts/raam.py rebalance` and by `/trade` (ma
 | 2026-11-02 | QQQM | buy | 174.407508675 | 285.27 | 285.53 | -9.1 | filled | RAAM rebalance (2026-10 signal) |
 | 2026-11-02 | SGOV | buy | 247.700985761 | 100.43 | 100.425 | 0.5 | filled | RAAM rebalance (2026-10 signal) |
 | 2026-11-02 | VV | buy | 28.453976151 | 349.71 | 349.98 | -7.7 | filled | RAAM rebalance (2026-10 signal) |
+| 2026-12-01 | DBC | sell | 305.047448152 | 29.91 | 29.915 | 1.7 | filled | RAAM rebalance (2026-11 signal) |
+| 2026-12-01 | VV | sell | 28.453976151 | 339.35 | 339.58 | 6.8 | filled | RAAM rebalance (2026-11 signal) |
+| 2026-12-01 | BTC | sell | 145.903519061 | 26.86 | 26.8 | -22.4 | filled | RAAM rebalance (2026-11 signal) |
+| 2026-12-01 | QQQM | sell | 174.407508675 | 272.7 | 273.0 | 11.0 | filled | RAAM rebalance (2026-11 signal) |
+| 2026-12-01 | SGOV | buy | 702.208125871 | 100.42 | 100.415 | 0.5 | filled | RAAM rebalance (2026-11 signal) |
