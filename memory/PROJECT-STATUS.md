@@ -6,23 +6,20 @@
 - Circuit breaker: not tripped (source of truth: `memory/state.json`)
 
 ## Latest health
-- Date: 2026-11-30 (last trading day of November)
-- Equity: $95,209.66 (day change: +0.43%)
-- Drawdown: -5.82% | High-water mark: $101,092.20
+- Date: 2026-12-01 (first trading day of December)
+- Equity: $95,805.92 (day change: +0.65%)
+- Drawdown: -5.23% | High-water mark: $101,092.20
 - Circuit breaker: not tripped (thresholds: -20% drawdown, -5% daily)
-- Positions:
+- Positions (targets from signal 2026-11, rebalanced this morning):
 
 | Symbol | Weight % | Target % | Drift % |
 |---|---|---|---|
-| QQQM | 49.60 | 50.0 | -0.40 |
-| SGOV | 26.20 | 25.0 | 1.20 |
-| VV | 10.09 | 10.0 | 0.09 |
-| DBC | 9.40 | 10.0 | -0.60 |
-| BTC | 3.98 | 5.0 | -1.02 |
+| SGOV | 99.55 | 100.0 | -0.45 |
 
+- Cash: $427.73
 - Alerts: none
-- Note: no position fell more than 5%, so no ETF-specific research was run. The drawdown is within the backtest's normal range. The month-end signal (2026-11 → 2026-12) ran: Core trend filter OFF, Shield all below the SGOV hurdle, target **100% SGOV**. Preflight ready for the 2026-12-01 rebalance. Review: noop (not first trading day).
-- Timestamp: 2026-11-30 ~21:45 UTC
+- Note: the portfolio is 100% SGOV (Core trend filter OFF, Shield all cash) after this morning's 5/5-filled rebalance. Signal: noop (not month-end). The November review was written: C&S -5.45% vs 60/40 -1.74%. Checkpoint 1 scorecard: 7 pass / 1 fail (O2, the 11-02 first-attempt halt, already fixed).
+- Timestamp: 2026-12-01 ~21:45 UTC
 
 ## Milestones
 - [x] 2026-09-23 Repo scaffolded, engine + tests written
