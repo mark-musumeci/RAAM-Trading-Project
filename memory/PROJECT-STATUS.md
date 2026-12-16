@@ -6,9 +6,9 @@
 - Circuit breaker: not tripped (source of truth: `memory/state.json`)
 
 ## Latest health
-- Date: 2026-12-15
-- Equity: $95,956.54 (day change: +0.01%)
-- Drawdown: -5.08% | High-water mark: $101,092.20
+- Date: 2026-12-16
+- Equity: $95,965.94 (day change: +0.01%)
+- Drawdown: -5.07% | High-water mark: $101,092.20
 - Circuit breaker: not tripped (thresholds: -20% drawdown, -5% daily)
 - Positions (targets from signal 2026-11):
 
@@ -19,7 +19,7 @@
 - Cash: $426.27
 - Alerts: none
 - Note: portfolio is 100% SGOV (Core trend filter OFF, Shield all cash). Signal: noop (not month-end; next 2026-12-31). Review: noop (not first trading day).
-- Timestamp: 2026-12-15 ~21:35 UTC
+- Timestamp: 2026-12-16 ~21:35 UTC
 
 ## Milestones
 - [x] 2026-09-23 Repo scaffolded, engine + tests written
