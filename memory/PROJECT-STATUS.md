@@ -6,9 +6,9 @@
 - Circuit breaker: not tripped (source of truth: `memory/state.json`)
 
 ## Latest health
-- Date: 2026-12-18
-- Equity: $95,692.65 (day change: -0.29%)
-- Drawdown: -5.34% | High-water mark: $101,092.20
+- Date: 2026-12-21
+- Equity: $95,700.06 (day change: +0.01%)
+- Drawdown: -5.33% | High-water mark: $101,092.20
 - Circuit breaker: not tripped (thresholds: -20% drawdown, -5% daily)
 - Positions (targets from signal 2026-11):
 
@@ -18,8 +18,8 @@
 
 - Cash: $426.27
 - Alerts: none
-- Note: portfolio is 100% SGOV (Core trend filter OFF, Shield all cash). Today's -0.29% looks like SGOV's second December ex-dividend date (listed 2026-12-18, paid 12-23; third-party source, not confirmed with iShares). It is not a price loss and needs no action. Signal: noop (not month-end; next 2026-12-31). Review: noop (not first trading day).
-- Timestamp: 2026-12-18 ~21:35 UTC
+- Note: portfolio is 100% SGOV (Core trend filter OFF, Shield all cash). Signal: noop (not month-end; next 2026-12-31). Review: noop (not first trading day).
+- Timestamp: 2026-12-21 ~21:33 UTC
 
 ## Milestones
 - [x] 2026-09-23 Repo scaffolded, engine + tests written
