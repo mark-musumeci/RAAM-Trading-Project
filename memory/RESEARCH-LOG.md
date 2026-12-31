@@ -3,6 +3,31 @@
 Findings from Claude web research (WebSearch/WebFetch), newest first. Context only: research never changes RAAM signals or weights.
 Format per entry: `## YYYY-MM-DD — topic`, question asked, 3–6 bullet summary, flags (if any), sources.
 
+## 2026-12-31 — month-end scan (effective month 2027-01)
+
+Searched: iShares closures/changes (IJH, IJR, EFA, EEM, AGG, IGOV, SGOV), Vanguard (VV, VAW, plus the Morningstar rename), Invesco/Schwab/SPDR (QQQM, DBC, SCHP, RWR, SPY), December/January closure lists, Grayscale BTC, December macro. Research limited: every page fetch returned HTTP 403 (mutualfunds.com, lpl.com, vanguard.com), so this rests on search summaries. The full mid-December list of 43 closing funds could not be read. No year-end recap found yet.
+
+- iShares: only the maturing iBonds Dec 2026 funds (IBMO, IBDR, IBHF) turned up, all non-universe. Nothing found on IJH, IJR, EFA, EEM, AGG, IGOV, SGOV.
+- Vanguard: VV was renamed "Vanguard Morningstar Large-Cap ETF" effective 2026-07-29, and its CRSP index was renamed after Morningstar bought CRSP. Per Vanguard, objective and management are unchanged; the ticker is still VV. Older than the 45-day window, noted for the record. Nothing found on VAW.
+- Invesco/Schwab/SPDR: nothing found on QQQM, DBC, SCHP, RWR, SPY. Closures seen by name were non-universe (Defiance 2X funds, Innovator, LongPoint).
+- Grayscale BTC: no halt, custodian issue or creation/redemption suspension found. Quoted at $26.72 on Dec 1, about -21% over the prior month. 21Shares (six) and ProShares (two) are closing crypto ETFs in January 2027; BTC is not among them.
+- Macro, week to Dec 11: Treasuries and the Bloomberg US Aggregate gained on safety demand, crude fell, and the dollar rose for a seventh straight week.
+- Macro, week to Dec 18: higher Treasury yields weighed on bonds, rising oil lifted commodities, and hawkish Fed-speak pressured gold and silver. No December figures found for REITs, international or emerging-market equities.
+
+**Flags:** none
+
+Sources:
+- https://www.barchart.com/story/news/3859203/ishares-ibonds-etf-near-final-distribution-date
+- https://www.financialcontent.com/article/bizwire-2026-10-15-ishares-ibonds-etfs-near-final-distribution-date
+- https://www.vanguardsouthamerica.com/en/home/news/name-changes-for-vanguard-equity-index-funds-and-crsp-morningstar-benchmarks
+- https://www.sec.gov/Archives/edgar/data/0000036405/000003640526000386/f45788d1.htm
+- https://www.mutualfunds.com/news/2026/12/15/fund-closures-and-fee-cuts-dec-15/
+- https://www.mutualfunds.com/news/2026/12/14/weekly-fund-changes-dec-11-2026/
+- https://massive.com/quote/btc
+- https://coinalertnews.com/news/2026/12/24/crypto-etf-liquidations-january-2027
+- https://www.lpl.com/research/blog/weekly-market-performance-december-11-2026.html
+- https://www.lpl.com/research/blog/weekly-market-performance-december-18-2026.html
+
 ## 2026-11-30 — month-end scan (effective month 2026-12)
 
 Searched: iShares closures/changes (IJH, IJR, EFA, EEM, AGG, IGOV, SGOV), Vanguard/Invesco/Schwab/SPDR (VV, VAW, QQQM, DBC, SCHP, RWR, SPY), Grayscale BTC, November macro. Research limited: search returned little ticker-specific news and no full-month November recap yet.
