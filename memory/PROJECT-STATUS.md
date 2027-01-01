@@ -6,9 +6,9 @@
 - Circuit breaker: not tripped (source of truth: `memory/state.json`)
 
 ## Latest health
-- Date: 2026-12-31
-- Equity: $95,863.64 (day change: +0.07%)
-- Drawdown: -5.17% | High-water mark: $101,092.20
+- Date: 2027-01-01 (market holiday, New Year's Day)
+- Equity: $95,854.14 (day change: 0.00%)
+- Drawdown: -5.18% | High-water mark: $101,092.20
 - Circuit breaker: not tripped (thresholds: -20% drawdown, -5% daily)
 - Positions (targets from signal 2026-11):
 
@@ -18,8 +18,8 @@
 
 - Cash: $426.27
 - Alerts: none
-- Note: signal 2026-12 generated for January 2027: 100% SGOV again (Core trend filter OFF, Shield all cash). Preflight ready; next rebalance day 2027-01-04. Review: noop (not first trading day).
-- Timestamp: 2026-12-31 21:34 UTC
+- Note: equity is $9.50 below the 2026-12-31 snapshot (a $0.01 difference in the SGOV mark; no trading today). Signal 2026-12 (100% SGOV) is due to execute 2027-01-04, the first trading day. Signal: not month-end. Review: noop, due 2027-01-04.
+- Timestamp: 2027-01-01 21:33 UTC
 
 ## Milestones
 - [x] 2026-09-23 Repo scaffolded, engine + tests written
